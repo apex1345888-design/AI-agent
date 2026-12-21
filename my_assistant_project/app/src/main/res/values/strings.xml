@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мой ассистент</string>
+    <string name="service_summary">Чтение текста с экрана для ассистента</string>
+    <string name="service_description">Позволяет ассистенту читать текст и элементы на экране, чтобы понимать, что происходит в приложениях.</string>
+    <string name="btn_enable">Включить службу доступности</string>
+    <string name="btn_read">Считать экран сейчас</string>
+    <string name="btn_share">Поделиться текстом экрана</string>
+    <string name="status_empty">Экран пока пуст. Перейдите в другое приложение (например, браузер или чат), затем вернитесь сюда и нажмите «Считать экран сейчас».</string>
+</resources>
